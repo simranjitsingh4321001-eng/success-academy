@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Success Academy | Trusted Computer Education Since 20+ Years</title>
+<meta name="description" content="New Year New Skills! New Year Special Admission Offer. Get on All Courses, 50% Discount at Success Academy.">
+<meta name="theme-color" content="#0a2a8f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0a2a8f;--blue2:#1b5cff;--navy:#061a5c;--yellow:#ffd21f;--red:#e8262e;--ink:#0b1b4d;--soft:#f2f6ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+.copy{transition:none}
+body{font-family:Poppins,system-ui,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-text-size-adjust:100%}
+a{text-decoration:none;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.6rem;border-radius:999px;font-weight:700;font-size:1rem;border:2px solid transparent;transition:transform .2s,box-shadow .2s;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 28px rgba(232,38,46,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.85);color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-yellow{background:var(--yellow);color:var(--navy);box-shadow:0 10px 28px rgba(255,210,31,.4)}
+/* HERO */
+.track{position:relative;height:520svh}
+.hero{position:sticky;top:0;height:100svh;min-height:520px;color:#fff;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(ellipse at 70% 55%,#2a6bff 0%,#0a2a8f 48%,#051450 100%)}
+.hero .glow{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:var(--sc,1);background:radial-gradient(circle at 18% 22%,rgba(255,210,31,.16),transparent 38%),radial-gradient(circle at 86% 18%,rgba(232,38,46,.16),transparent 36%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero.nogl #gl,.hero.nogl .flash,.hero.nogl .cue,.hero.nogl .final{display:none}
+.track.nogl{height:auto}.track.nogl .hero{position:relative;height:auto;min-height:100svh}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:var(--sc,1);background:linear-gradient(180deg,rgba(3,12,51,.78) 0%,rgba(3,12,51,.4) 45%,transparent 66%)}
+.flash{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff6cf,#ffc933 60%,#ff9a00)}
+.cue{position:absolute;left:0;right:0;bottom:18px;z-index:2;text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;pointer-events:none}
+.cue i{display:block;width:2px;height:26px;margin:8px auto 0;background:linear-gradient(var(--yellow),transparent);animation:cue 1.6s ease-in-out infinite}
+@keyframes cue{50%{transform:translateY(8px);opacity:.4}}
+.final{position:absolute;left:0;right:0;bottom:0;z-index:4;opacity:0;pointer-events:none;text-align:center;padding:60px 20px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(3,12,51,.88))}
+.final h3{font-size:clamp(1.4rem,5.5vw,2.2rem);font-weight:800;margin-bottom:.9rem;text-shadow:0 3px 16px rgba(0,0,0,.5)}
+.final h3 span{color:var(--yellow)}
+.final .cta{justify-content:center}
+.nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:16px 20px}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:.2px;display:flex;align-items:center;gap:.55rem}
+.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--yellow);color:var(--navy);font-style:normal;font-weight:800;font-size:.85rem}
+.nav .btn{min-height:42px;padding:.4rem 1.1rem;font-size:.9rem}
+.copy{position:relative;z-index:2;padding:12px 20px 0;max-width:640px}
+.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:.4rem .9rem;border-radius:999px;font-size:.78rem;font-weight:600;backdrop-filter:blur(6px)}
+h1{font-size:clamp(2.6rem,11vw,5.4rem);line-height:1.02;font-weight:800;margin:1rem 0 .7rem;letter-spacing:-.02em;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+h1 span{color:var(--yellow)}
+.sub{font-size:clamp(1rem,3.8vw,1.25rem);font-weight:600;opacity:.95;max-width:30ch}
+.offer-row{display:flex;align-items:center;gap:16px;margin:1.3rem 0}
+.badge{flex:none;width:98px;height:98px;border-radius:50%;background:var(--yellow);color:var(--navy);display:grid;place-content:center;text-align:center;line-height:1;transform:rotate(-8deg);box-shadow:0 0 0 5px rgba(255,255,255,.9),0 12px 30px rgba(0,0,0,.35)}
+.badge b{font-size:2rem;font-weight:800}
+.badge small{font-size:.72rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;margin-top:3px}
+.offer-row p{font-weight:700;font-size:1.05rem;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* SECTIONS */
+section.blk{padding:72px 20px}
+.wrap{max-width:1100px;margin:0 auto}
+.eyebrow{color:var(--red);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.9rem,7vw,3rem);line-height:1.1;font-weight:800;margin:.4rem 0 2rem;color:var(--blue);letter-spacing:-.01em}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:var(--soft);border-radius:22px;padding:24px;display:flex;align-items:center;gap:16px;border:1px solid #e1e9ff;min-width:0}
+.card svg{flex:none;width:52px;height:52px;padding:11px;border-radius:16px;background:var(--blue);color:var(--yellow)}
+.card h3{font-size:1.1rem;font-weight:700;color:var(--ink)}
+.strip{background:linear-gradient(120deg,var(--red),#b8141b);color:#fff;text-align:center;padding:64px 20px}
+.strip .big{font-size:clamp(2rem,8vw,3.6rem);font-weight:800;line-height:1.1;margin:.5rem auto 1.4rem;max-width:18ch}
+.strip .big span{color:var(--yellow)}
+.chip{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:.7rem 1.4rem;border-radius:999px}
+.benefits{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.ben{background:#fff;border:2px solid #dfe8ff;border-radius:22px;padding:22px 16px;text-align:center;font-weight:700;color:var(--blue);min-width:0}
+.ben svg{width:40px;height:40px;color:var(--red);margin-bottom:.6rem}
+.contact{background:var(--navy);color:#fff;text-align:center;border-radius:32px;padding:48px 20px;max-width:1100px;margin:0 auto;background-image:radial-gradient(circle at 80% 0%,rgba(27,92,255,.55),transparent 55%)}
+.contact h2{color:#fff;margin-bottom:1.5rem}
+.phones{display:grid;gap:14px;max-width:520px;margin:0 auto 1.5rem}
+.phone{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:14px 16px}
+.phone b{font-size:1.35rem;letter-spacing:.5px}
+.addr{margin:0 auto 1.8rem;font-weight:600;opacity:.9}
+footer{padding:24px 20px 36px;text-align:center;font-size:.85rem;color:#5a6a9a}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}.benefits{grid-template-columns:repeat(4,1fr)}.phones{grid-template-columns:1fr 1fr;max-width:none}.hero{min-height:100svh}.copy{padding:40px 6vw 0}.nav{padding:20px 6vw}.badge{width:116px;height:116px}.badge b{font-size:2.4rem}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.copy{max-width:52%}}
+@media(prefers-reduced-motion:reduce){.hero .glow{animation:none}}
+</style>
+</head>
+<body>
+<div class="track" id="track">
+<header class="hero" id="hero">
+  <div class="glow"></div>
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <nav class="nav">
+    <div class="brand"><i>SA</i>Success Academy</div>
+    <a class="btn btn-yellow" href="tel:+917717304492">Call Now</a>
+  </nav>
+  <div class="copy">
+    <span class="pill">Trusted Computer Education Since 20+ Years</span>
+    <h1>New Year <span>New Skills!</span></h1>
+    <p class="sub">New Year Special Admission Offer.</p>
+    <div class="offer-row">
+      <div class="badge"><b>50%</b><small>Discount</small></div>
+      <p>Get on All Courses, 50% Discount</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-red" href="#contact">Book Free Counselling</a>
+      <a class="btn btn-ghost" href="tel:+917717304492">Call 7717304492</a>
+    </div>
+  </div>
+  <div class="flash" id="flash"></div>
+  <div class="cue" id="cue">Scroll to enter<i></i></div>
+  <div class="final" id="final">
+    <h3>Admission Open. <span>Book Free Counselling</span></h3>
+    <div class="cta">
+      <a class="btn btn-red" href="tel:+917717304492">Call 7717304492</a>
+      <a class="btn btn-yellow" href="tel:+918837878950">Call 8837878950</a>
+    </div>
+  </div>
+</header>
+</div>
+
+<section class="blk" id="courses"><div class="wrap">
+  <div class="eyebrow">Success Academy</div>
+  <h2>Our Courses</h2>
+  <div class="grid">
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20M12 8.5l.9 1.8 1.8.9-1.8.9-.9 1.8-.9-1.8-1.8-.9 1.8-.9z"/></svg><h3>Basic + CCC + AI Tools</h3></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg><h3>Tally Prime with GST</h3></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l3-1 11-11-2-2L5 17zM14 6l2 2M4 20h16"/></svg><h3>DTP</h3></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg><h3>Advance Excel</h3></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg><h3>ITP (All-in-One Package)</h3></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4l12 5V5zM16 9.5a3.5 3.5 0 010 5M7 15l1.5 5h2.5L10 16"/></svg><h3>Digital Marketing</h3></div>
+  </div>
+</div></section>
+
+<section class="strip">
+  <div class="eyebrow" style="color:var(--yellow)">New Year Special Admission Offer</div>
+  <p class="big">Get on All Courses, <span>50% Discount</span></p>
+  <span class="chip">Free Registration</span>
+</section>
+
+<section class="blk"><div class="wrap">
+  <div class="eyebrow">Why Success Academy</div>
+  <h2>Special Benefits</h2>
+  <div class="benefits">
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Free Registration</div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Free Career Counselling</div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>100% Practical Training</div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></svg>Certificate on Course Completion</div>
+  </div>
+</div></section>
+
+<section class="blk" id="contact" style="padding-top:0"><div class="contact">
+  <div class="eyebrow" style="color:var(--yellow)">Success Academy</div>
+  <h2>Contact Us</h2>
+  <div class="phones">
+    <div class="phone"><b>7717304492</b><a class="btn btn-yellow" href="tel:+917717304492">Call</a></div>
+    <div class="phone"><b>8837878950</b><a class="btn btn-yellow" href="tel:+918837878950">Call</a></div>
+  </div>
+  <p class="addr">[ADDRESS]</p>
+  <a class="btn btn-red" href="tel:+917717304492">Book Free Counselling</a>
+</div></section>
+
+<footer>© Success Academy. Trusted Computer Education Since 20+ Years.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
